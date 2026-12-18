@@ -2,20 +2,17 @@
   "schemaVersion": 1,
   "id": "borderlessmining",
   "version": "${version}",
-
   "name": "Borderless Mining (Unofficial 1.21.1 Port)",
   "description": "Unofficial Fabric 1.21.1 port. Adds borderless fullscreen, an in-game toggle, and configuration controls.",
   "authors": [
     "JustHari01 (port)",
     "comp500 (original mod)"
   ],
-
   "license": "MIT",
   "icon": "assets/borderlessmining/icon.png",
-
   "environment": "client",
   "entrypoints": {
-    "modmenu" : [
+    "modmenu": [
       "link.infra.borderlessmining.config.ModMenuCompat"
     ]
   },
@@ -26,7 +23,6 @@
     }
   ],
   "accessWidener": "borderlessmining.accesswidener",
-
   "depends": {
     "fabricloader": ">=0.16.10",
     "fabric-resource-loader-v0": "*",
@@ -34,5 +30,9 @@
   },
   "suggests": {
     "modmenu": ">=11.0.5"
+  },
+  "contact": {
+    "sources": "https://github.com/JustHari01/Borderless-Mining-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Borderless-Mining-1.21.1-Fabric-Port/issues"
   }
 }
