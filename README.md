@@ -22,3 +22,4 @@ AI assistance was used to help adapt the source for Minecraft 1.21.1; the releas
 
 Original project: https://modrinth.com/mod/borderless-mining
 Upstream source: https://github.com/comp500/BorderlessMining
+The 1.21.1 Fabric port source and issue tracker are maintained in this repository.
